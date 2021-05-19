@@ -5,11 +5,11 @@
 ![](https://www.atsistemas.com/dam/jcr:20b575da-1767-43dc-b18f-4f2a9f722877/1375-775-tailwind-css.png)
 ![](https://seocom.agency/wp-content/uploads/2019/02/bootstrap-stack.png)
 ## Administracion.
-![](https://i1.wp.com/unaaldia.hispasec.com/wp-content/uploads/2021/04/github.png?resize=1024%2C414&ssl=1)
+![](https://seocom.agency/wp-content/uploads/2019/02/bootstrap-stack.png)
 ![](https://i.pinimg.com/564x/71/26/cd/7126cdceaae0b3225e4af95d593a7236.jpg)
 ## Base de Datos.
 ![](https://1000marcas.net/wp-content/uploads/2020/11/MySQL-logo-600x311.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/200px-Postgresql_elephant.svg.png)
 ## Backend y Framework.
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/711px-PHP-logo.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/200px-PHP-logo.svg.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/200px-Laravel.svg.png)

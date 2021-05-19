@@ -16,7 +16,7 @@
 6. Creacion de los CRUD Plataformas (games).
 
 ###  Para frontend utilizamos lenguaje HTML,CSS,JS y JQuery.
-
+* Crear (Pages.Blades.php):
 1. Creacion de Ranking .
 2. Creacion de Listas (Publicas,Mis listas).
 3. Creacion de Welcome.

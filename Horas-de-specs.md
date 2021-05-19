@@ -1,4 +1,4 @@
-1- Crear Base de Datos. 12h.
+1-Crear Base de Datos (12h).
 2- Implementar Base de Datos i migraciones. 5h.
 3- Roles de usuarios (admin,users,invitados). 2h.
 4- Subir a un dominio 2h.

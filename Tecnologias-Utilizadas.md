@@ -5,8 +5,8 @@
 ![](https://www.atsistemas.com/dam/jcr:20b575da-1767-43dc-b18f-4f2a9f722877/1375-775-tailwind-css.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/250px-Bootstrap_logo.svg.png)
 ## Administracion.
-![](https://seocom.agency/wp-content/uploads/2019/02/bootstrap-stack.png)
-![](https://i.pinimg.com/564x/71/26/cd/7126cdceaae0b3225e4af95d593a7236.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/245px-GitHub_logo_2013.svg.png)
+![](https://www.google.com/search?q=scrum+logo&client=ubuntu&hs=3Us&sxsrf=ALeKk02kAOwb4NUfU9gSf8AjfP7cLTHDmg:1621461388089&tbm=isch&source=iu&ictx=1&fir=fMeP97nMs6X4WM%252CVPNjnV8PmSTwRM%252C_&vet=1&usg=AI4_-kSBYyxdLO3T2-1BtTQfht5OMgnrMg&sa=X&ved=2ahUKEwi88baw3tbwAhUBgRoKHe-sBXcQ9QF6BAgOEAE#imgrc=fMeP97nMs6X4WM)
 ## Base de Datos.
 ![](https://1000marcas.net/wp-content/uploads/2020/11/MySQL-logo-600x311.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/200px-Postgresql_elephant.svg.png)

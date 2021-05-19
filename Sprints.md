@@ -1,26 +1,28 @@
-1. Wireframes
-2. Maquetar + Implementar
-3. Roles
-4. Crear DBB + Migraciones + Implementar
-5. NAV Lateral Admin + User
-6. Pagina Ranking - CRUD Videojuegos
-7. Landing Page
-8. Pagina Ranking Global
-9. Pagina Listas Publicas
-10. Pagina Mis Listas
-11. README + Wiki (4h).
-12. Pagina Inicio
-13. Mis Listas - CRUD
-14. Añadir Juegos Ranking
-15. Añadir Juegos Listas
-16. Importacion 
-17. Seeader
-18. NAV Lateral Admin (RUTAS)
-19. NAV Lateral User (RUTAS)
-20. Slider (Users y Admin)
-21. Enviar Email
-22. Subir a Heroku
-23. Preparar Presentacion
-24. Funcionalidad Pag.Principal (User y Admin)
-25. Diseño Web
-26. Validacion Email
+1. Wireframes -> (2h)
+2. Maquetar + Implementar -> (2h)
+3. Roles -> (3h)
+4. Crear DBB + Migraciones + Implementar -> (17h)
+5. NAV Lateral Admin + User -> (2h)
+6. Pagina Ranking - CRUD Videojuegos -> (8h)
+7. Landing Page -> (2h)
+8. Pagina Ranking Global -> (3h)
+9. Pagina Listas Publicas -> (3h)
+10. Pagina Mis Listas -> (5h)
+11. README + Wiki -> (4h).
+12. Pagina Inicio -> (2h)
+13. Mis Listas - CRUD -> (6h)
+14. Añadir Juegos Ranking -> (6h)
+15. Añadir Juegos Listas -> (8h)
+16. Importacion -> (13H)
+17. Seeader -> (8h)
+18. NAV Lateral Admin (RUTAS) -> (2h)
+
+horas totales : 141h
+19. NAV Lateral User (RUTAS) -> (2h)
+20. Slider (Users y Admin) -> (2h)
+21. Enviar Email -> (13h)
+22. Subir a Heroku -> (4h)
+23. Preparar Presentacion -> (10h)
+24. Funcionalidad Pag.Principal (User y Admin) -> (4h)
+25. Diseño Web -> (7h)
+26. Validacion Email -> (9h)

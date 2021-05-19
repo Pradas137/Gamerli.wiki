@@ -3,7 +3,7 @@
 ![](https://www.bonaval.com/templates/yootheme/cache/html-css-js-jquery-2a0c7985.webp)
 ## Diseño.
 ![](https://www.atsistemas.com/dam/jcr:20b575da-1767-43dc-b18f-4f2a9f722877/1375-775-tailwind-css.png)
-![](https://seocom.agency/wp-content/uploads/2019/02/bootstrap-stack.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/250px-Bootstrap_logo.svg.png)
 ## Administracion.
 ![](https://seocom.agency/wp-content/uploads/2019/02/bootstrap-stack.png)
 ![](https://i.pinimg.com/564x/71/26/cd/7126cdceaae0b3225e4af95d593a7236.jpg)

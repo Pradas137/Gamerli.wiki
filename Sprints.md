@@ -16,8 +16,6 @@
 16. Importacion -> (13H)
 17. Seeader -> (8h)
 18. NAV Lateral Admin (RUTAS) -> (2h)
-
-horas totales : 141h
 19. NAV Lateral User (RUTAS) -> (2h)
 20. Slider (Users y Admin) -> (2h)
 21. Enviar Email -> (13h)
@@ -26,3 +24,5 @@ horas totales : 141h
 24. Funcionalidad Pag.Principal (User y Admin) -> (4h)
 25. Diseño Web -> (7h)
 26. Validacion Email -> (9h)
+
+horas totales : (140h)

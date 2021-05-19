@@ -1,12 +1,12 @@
-1- Crear Base de Datos. 12h
-2- Implementar Base de Datos i migraciones. 5h
-3- Roles de usuarios (admin,users,invitados). 2h
-4- Subir a un dominio 2h
-5- Login y Registro Users. 1h
-6- Confirmación por correo 6h
-7- Wireframes y estilo base 2h
-8- Plantilla y diseño 12h
-9- Landing Page. 2h
+1- Crear Base de Datos. 12h.
+2- Implementar Base de Datos i migraciones. 5h.
+3- Roles de usuarios (admin,users,invitados). 2h.
+4- Subir a un dominio 2h.
+5- Login y Registro Users. 1h.
+6- Confirmación por correo 6h.
+7- Wireframes y estilo base 2h.
+8- Plantilla y diseño 12h.
+9- Landing Page. 2h.
 10- Funcionalidad pagina principal User y Admin. 3h
 11- Página principal User. (sección videojuegos, entradas más recientes propias, solicitudes realizadas, mis listas, listas globales,
 sistema de amigos(?, configuración de cuenta ) 7h

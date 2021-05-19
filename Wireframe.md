@@ -1,1 +1,5 @@
-![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/0.png)
+* ![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/0.png)
+* ![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/0.png)
+* ![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/0.png)
+* ![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/0.png)
+* ![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/0.png)

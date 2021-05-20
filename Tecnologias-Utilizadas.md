@@ -1,5 +1,5 @@
 * # Tecnologías Utilizadas
-* ## Los 3 Mosqueteros  y D'artagnan.
+* ## Web.
 1. HTML
 2. CSS
 3. JavaScript
@@ -16,3 +16,7 @@
 * ## Backend y Framework.
 1. PHP
 2. Laravel
+* ## Administración.
+1. Github
+2. Scrum
+3. Figma

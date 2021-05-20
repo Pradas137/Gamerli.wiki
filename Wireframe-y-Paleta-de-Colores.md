@@ -14,3 +14,4 @@
 
 # Colores
 * https://coolors.co/ffffff-c0c0c0-808080-404040-000000-ffbb24-059669-3b82f6-2563eb-1d4ed8
+* ![](https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/colors%20(1).png)

@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/favicon.ico" width="200"></a></p>
+<p align="center"><img src="https://github.com/Pradas137/Gamerli/blob/pro/wireframe_colors_images/favicon.ico" width="300"></a></p>
 
 ## Proyecto:
 - Aplicación web para la gestión de listas de videojuegos , rating y comunidad.

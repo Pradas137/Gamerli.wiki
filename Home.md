@@ -22,6 +22,10 @@
 3. Creacion de Welcome.
 4. Creacion de Dashboard.
 
+# Link a la web:
+
+https://gamerli.herokuapp.com/
+
 # Autores
 - Carlos Jurado.
 - Adrian Pradas.
